@@ -1,0 +1,6 @@
+{
+  "name": "Thinkopedia",
+  "description": "Premium AI & Technology Learning Platform. Master Artificial Intelligence, Machine Learning, programming, automation, and productivity with interactive tools, custom guides, and AI tutors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
